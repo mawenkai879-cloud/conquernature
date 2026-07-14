@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+run_logs*/
+checkpoints*/
+*.pth
+*.pt
+*.ckpt
+data/
+datasets_raw/
+*.tar
+*.zip
+*.gz
+*.log
+.DS_Store
+nohup.out
